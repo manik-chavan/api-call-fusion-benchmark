@@ -1,0 +1,8 @@
+# datasets are not redistributed; see data/README.md
+data/*.csv
+# experiment outputs
+results*/
+malfusion_v2*/
+*.npz
+__pycache__/
+.ipynb_checkpoints/

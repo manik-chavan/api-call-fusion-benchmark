@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Rethinking Sequence-Graph Fusion and Adversarial Training for API-Call Malware Detection: A Deduplicated, Statistically Validated Benchmark"
+type: software
+authors:
+  - family-names: Chavan
+    given-names: Manik Kishan
+    affiliation: "School of Computing Science, Engineering and Artificial Intelligence, VIT Bhopal University"
+    orcid: "https://orcid.org/0000-0003-4097-1525"
+  - family-names: Yadav
+    given-names: Anil Kumar
+    affiliation: "School of Computing Science, Engineering and Artificial Intelligence, VIT Bhopal University"
+    orcid: "https://orcid.org/0000-0003-4027-8229"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-06
